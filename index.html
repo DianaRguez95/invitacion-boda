@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestra Boda Civil | Diana & Edgar</title>
+
+  <!--Tipografías Google Fonts similares a tu maqueta-->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Gwendolyn:wght@400;700&display=swap" rel="stylesheet" />  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!--Reproductor de música flotante-->
+  <audio id="bg-music" loop preload="auto">
+    <source src="audio/zelda_lullaby.mp3" type="audio/mpeg" />
+  </audio>
+  <button id="music-toggle" class="music-btn" aria-label="Reproducir o pausar música" title="Música de fondo">
+    <span id="music-icon">♪</span>
+    <span id="music-label">Música</span>
+  </button>
+
+  <!--PORTADA-->
+  <header class="seccion-portada">
+    <div class="portada-franjas-laterales"></div>
+    <div class="contenedor portada-contenido reveal">
+      <img src="img/emblema-41.png" alt="41 Aniversario The Legend of Zelda" class="emblema-41" />
+
+      <div class="pareja-vitrales2-wrap">
+        <img src="img/pareja-vitrales2.png" alt="Ilustración de Diana y Edgar estilo vitral Zelda" class="pareja-vitrales2" />
+      </div>
+
+      <p class="subtitulo-casamos">¡NOS CASAMOS!</p>
+      <h1 class="nombres-novios">Diana <span class="ampersand">&amp;</span> Edgar</h1>
+    </div>
+  </header>
+
+  <!--FRANJA BODA CIVIL-->
+  <section class="franja-verde-dorada">
+    <div class="contenedor reveal">
+      <p class="franja-subtitulo">TENEMOS EL HONOR DE INVITARLOS A NUESTRA</p>
+      <h2 class="franja-titulo-principal">BODA CIVIL</h2>
+    </div>
+  </section>
+
+  <!--FECHA Y CITA-->
+  <section class="seccion-fecha">
+    <div class="contenedor reveal">
+      <div class="fecha-bloque">
+        <span class="fecha-texto">DOMINGO</span>
+        <span class="fecha-separador"></span>
+        <span class="fecha-numero">21</span>
+        <span class="fecha-separador"></span>
+        <span class="fecha-texto">FEBRERO</span>
+      </div>
+      <p class="fecha-anio">2027</p>
+
+      <img src="img/trifuerza-brillo.png" alt="Trifuerza" class="trifuerza-icono pulso-dorado" />
+
+      <div class="marco-pareja-wrap">
+        <img src="img/marco-pareja.png" alt="Diana y Edgar en campo de flores" class="marco-pareja" />
+      </div>
+
+      <blockquote class="frase-hyrule">
+        “Hay historias que están destinadas a cruzarse y aventuras que solo se disfrutan en equipo.”
+      </blockquote>
+    </div>
+  </section>
+
+  <!--CEREMONIA CIVIL, RECEPCIÓN E ITINERARIO-->
+  <section class="seccion-itinerario">
+    <div class="contenedor">
+      <div class="lugar-header reveal">
+        <h2 class="titulo-seccion-dorado">CEREMONIA CIVIL Y RECEPCIÓN</h2>
+        <img src="img/icono-pin-corazon.png" alt="Ubicación" class="icono-pin" />
+        <h3 class="nombre-salon">Terraza Jardines de Bambú</h3>
+        <p class="direccion-salon">
+          Av. Perif. Pte. Manuel Gómez Morín 2100,<br />
+          Paseos del Sol, 45079 Zapopan, Jal.
+        </p>
+        <a href="https://maps.app.goo.gl/RRxgM6amB9NukvRx9" target="_blank" rel="noopener noreferrer" class="btn-dorado">
+          VER UBICACIÓN
+        </a>
+      </div>
+
+      <!--Pergamino con Kologs animados-->
+      <div class="pergamino-wrapper reveal">
+        <img src="img/kolog-arriba.png" alt="Kolog" class="kolog kolog-arriba" />
+        <img src="img/kologs-izq.png" alt="Kologs" class="kolog kolog-izq" />
+        <img src="img/kologs-der.png" alt="Kologs" class="kolog kolog-der" />
+
+        <div class="pergamino-card">
+          <h3 class="titulo-itinerario">ITINERARIO</h3>
+
+          <ul class="lista-itinerario">
+            <li class="item-itinerario item-izq">
+              <img src="img/ico-ceremonia.png" alt="Ceremonia" class="ico-itinerario" />
+              <div class="info-itinerario">
+                <span class="hora">5:00 p.m. a 6:00 p.m.</span>
+                <span class="actividad">Ceremonia</span>
+              </div>
+            </li>
+
+            <li class="item-itinerario item-der">
+              <div class="info-itinerario">
+                <span class="hora">6:00 p.m. a 6:30 p.m.</span>
+                <span class="actividad">Brindis</span>
+              </div>
+              <img src="img/ico-brindis.png" alt="Brindis" class="ico-itinerario" />
+            </li>
+
+            <li class="item-itinerario item-izq">
+              <img src="img/ico-baile.png" alt="Primer baile" class="ico-itinerario" />
+              <div class="info-itinerario">
+                <span class="hora">6:30 p.m. a 7:00 p.m.</span>
+                <span class="actividad">Primer baile</span>
+              </div>
+            </li>
+
+            <li class="item-itinerario item-der">
+              <div class="info-itinerario">
+                <span class="hora">7:00 p.m. a 8:00 p.m.</span>
+                <span class="actividad">Cena</span>
+              </div>
+              <img src="img/ico-cena.png" alt="Cena" class="ico-itinerario" />
+            </li>
+
+            <li class="item-itinerario item-izq">
+              <img src="img/ico-fiesta.png" alt="Fiesta y snacks" class="ico-itinerario" />
+              <div class="info-itinerario">
+                <span class="hora">8:00 p.m. a 9:00 p.m.</span>
+                <span class="actividad">Fiesta y snacks</span>
+              </div>
+            </li>
+
+            <li class="item-itinerario item-der">
+              <div class="info-itinerario">
+                <span class="hora">9:00 a 9:30 hrs</span>
+                <span class="actividad">Partir el pastel</span>
+              </div>
+              <img src="img/ico-pastel.png" alt="Partir el pastel" class="ico-itinerario" />
+            </li>
+
+            <li class="item-itinerario item-izq">
+              <img src="img/ico-musica.png" alt="Fiesta" class="ico-itinerario" />
+              <div class="info-itinerario">
+                <span class="hora">9:30 p.m.</span>
+                <span class="actividad">¡Disfrutar el resto de la fiesta!</span>
+              </div>
+            </li>
+
+            <li class="item-itinerario item-der">
+              <div class="info-itinerario">
+                <span class="hora">11:00 p.m.</span>
+                <span class="actividad">Fin del evento</span>
+              </div>
+              <img src="img/ico-fin.png" alt="Fin del evento" class="ico-itinerario" />
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--CÓDIGO DE VESTIMENTA-->
+  <section class="seccion-vestimenta">
+    <div class="contenedor reveal">
+      <div class="vestimenta-card">
+        <h2 class="titulo-seccion-dorado">CÓDIGO DE VESTIMENTA</h2>
+        <p class="vestimenta-estilo">Semiformal</p>
+
+        <div class="medallones-grid">
+          <div class="medallon-item">
+            <img src="img/medallon-morado.png" alt="Color Morado" />
+            <span>Morado</span>
+          </div>
+          <div class="medallon-item">
+            <img src="img/medallon-amarillo.png" alt="Color Amarillo" />
+            <span>Amarillo</span>
+          </div>
+          <div class="medallon-item">
+            <img src="img/medallon-verde.png" alt="Color Verde" />
+            <span>Verde</span>
+          </div>
+          <div class="medallon-item">
+            <img src="img/medallon-naranja.png" alt="Color Naranja" />
+            <span>Naranja</span>
+          </div>
+          <div class="medallon-item">
+            <img src="img/medallon-azul.png" alt="Color Azul" />
+            <span>Azul</span>
+          </div>
+          <div class="medallon-item">
+            <img src="img/medallon-rojo.png" alt="Color Rojo" />
+            <span>Rojo</span>
+          </div>
+        </div>
+
+        <div class="prohibidos-box">
+          <div class="prohibidos-texto">
+            <h3>COLORES<br />PROHIBIDOS</h3>
+          </div>
+          <div class="prohibidos-muestras">
+            <div class="muestra-item">
+              <img src="img/prohibido-blanco.png" alt="Blanco y tonos claros" />
+              <span>BLANCO Y<br />TONOS CLAROS</span>
+            </div>
+            <div class="muestra-item">
+              <img src="img/prohibido-olivo.png" alt="Verde olivo y derivados" />
+              <span>VERDE OLIVO<br />Y DERIVADOS</span>
+            </div>
+          </div>
+        </div>
+
+        <img src="img/escudo-real-dorado.png" alt="Emblema Real" class="escudo-vestimenta" />
+      </div>
+    </div>
+  </section>
+
+  <!--MESA DE REGALOS (LLUVIA DE SOBRES)-->
+  <section class="seccion-regalos">
+    <img src="img/esquina-dorada.png" alt="" class="esquina esq-sup-izq" />
+    <img src="img/esquina-dorada.png" alt="" class="esquina esq-sup-der" />
+    <img src="img/esquina-dorada.png" alt="" class="esquina esq-inf-izq" />
+    <img src="img/esquina-dorada.png" alt="" class="esquina esq-inf-der" />
+
+    <div class="contenedor regalos-contenido reveal">
+      <h2 class="titulo-seccion-dorado">MESA DE<br />REGALOS</h2>
+
+      <img src="img/urna-lluvia-sobres.png" alt="Urna Lluvia de Sobres" class="urna-img flotar-lento" />
+
+      <p class="regalos-texto">
+        Su presencia es nuestro mejor regalo, pero si desean tener un detalle con nosotros, realizaremos una <strong>“Lluvia de sobres”</strong>.
+      </p>
+      <p class="regalos-texto">
+        En la recepción encontrarán una urna donde podrán depositar su obsequio en efectivo.
+      </p>
+    </div>
+  </section>
+
+  <!--CONFIRMACIÓN DE ASISTENCIA (RSVP)-->
+  <section class="seccion-asistencia">
+    <img src="img/flores-izq.png" alt="" class="flores-laterales flores-izq" />
+    <img src="img/flores-der.png" alt="" class="flores-laterales flores-der" />
+
+    <div class="contenedor asistencia-contenido reveal">
+      <div class="asistencia-card">
+        <img src="img/sello-lacre.png" alt="Sello Real" class="sello-lacre" />
+
+        <h2 class="titulo-asistencia">CONFIRMACIÓN<br />DE ASISTENCIA</h2>
+        <p class="pregunta-asistencia">¿Podrán acompañarnos en nuestro gran día?</p>
+
+        <div class="botones-rsvp">
+          <a
+            href="https://wa.me/523231218568?text=%C2%A1Hola%20Diana%20y%20Edgar!%20Con%20mucho%20gusto%20confirmo%20nuestra%20asistencia%20a%20su%20boda%20civil.%20Somos%20[Escribe%20aquí%20el%20número%20de%20personas%20asignadas]:%20[Nombres]."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-dorado btn-rsvp"
+          >
+            ¡Claro que sí!
+          </a>
+
+          <a
+            href="https://wa.me/523231218568?text=Hola%20Diana%20y%20Edgar,%20muchas%20gracias%20por%20la%20invitaci%C3%B3n%20a%20su%20boda%20civil.%20Lamentablemente%20en%20esta%20ocasi%C3%B3n%20no%20podremos%20acompa%C3%B1arlos.%20%C2%A1Les%20deseamos%20lo%20mejor!"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-dorado btn-rsvp btn-rsvp-no"
+          >
+            No, lo siento
+          </a>
+        </div>
+
+        <p class="fecha-limite-rsvp">Fecha límite 10 de Enero del 2027</p>
+      </div>
+
+      <div class="nota-logistica-rsvp">
+        <p>
+          Por favor, les pedimos total honestidad en su respuesta, ya que la planeación y los costos se consideran por persona; por ello es de suma importancia que confirmen si podrán asistir o no.
+        </p>
+        <p>
+          Recuerden indicar la cantidad exacta de personas que les mencionamos en su mensaje personalizado de WhatsApp. Asimismo, les compartimos que, si no recibimos confirmación dentro del tiempo límite establecido, su lugar quedará descartado automáticamente.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-boda">
+    <p>Diana &amp; Edgar • 21 de Febrero de 2027</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
